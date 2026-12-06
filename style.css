@@ -1,18 +1,26 @@
-/* Configurações gerais */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* Corpo */
+body{
+    background-color: rgb(0, 107, 36);
+    color: rgb(255, 255, 255);
+    font-family: Arial;
+}
+/*site */
+header{background-color: rgb(30, 138, 66);
+color:azure;
+padding: 20px;
+text-align: center;
 }
 
-/* Página */
-body {
-    background-color: #000;
-    color: #fff;
-    font-family: Arial, sans-serif;
+main{
+    background-color: rgb(30, 138, 66);
+    color: white;
+    width: 40%;
+    height: 300px;
+}
+.dashboard{background-color: rgb(30, 138, 66);
+color: white;
+width: 60%;
+min-height: 500px;
+border-radius: 20px;
 }
 
-/* Estrutura principal */
-main {
-    min-height: 100vh;
-}
