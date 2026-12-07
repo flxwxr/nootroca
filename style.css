@@ -16,6 +16,9 @@ main{
     color: white;
     width: 40%;
     height: 300px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
 }
 .dashboard{background-color: rgb(30, 138, 66);
 color: white;
@@ -23,4 +26,5 @@ width: 60%;
 min-height: 500px;
 border-radius: 20px;
 }
+
 
